@@ -14,7 +14,7 @@ We want a stable and standardized workflow for SV calling in Human WGS projects.
 ## Requirements
 Always:  “Findable, Useful, Citeable”
 
-* Quality fluffly…)  
+* Quality (sorry for being fluffly…)  
     - Enable scientific discovery
     - Be largely accepted in the research community
 * Performance  

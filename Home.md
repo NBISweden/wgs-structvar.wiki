@@ -38,6 +38,8 @@ Note that SV is an ill-defined concept, including a number of redundant subclass
 * Project leader/Scrum master: Pall Olason
 * Coders: Johan Viklund, Samuel Lampa
 
-
+## Project charter
+First draft
+https://docs.google.com/presentation/d/17jhDfkGswnnI6YiSeiQNAGaMERZZDmeSRx6HHgH0PI0/edit#slide=id.p4
 
 

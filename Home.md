@@ -13,25 +13,26 @@ We want a stable and standardized workflow for SV calling in Human WGS projects.
 
 ## Requirements
 Always:  “Findable, Useful, Citeable”
-•	Quality fluffly…)
+
+* Quality fluffly…)
 - Enable scientific discovery
 - Be largely accepted in the research community
-•	Performance
+* Performance
 - Flexibility in software to avoid overuse of CPU-intense programs 
 - Easy tracking and re-run of failed runs for large sample sets (1000+)
 - Available (through the module system?) at relevant Uppmax clusters 
 - Efficient use of CPU at Uppmax
 - Possible to run at production hardware at NGI and Clinical Genomics
-•	Tools
+* Tools
 - Implemented in NextFlow, to allow synergy between ongoing SciLifeLab development projects (RNASeq, Somatic variant calling)
 
 Note that SV is an ill-defined concept, including a number of redundant subclasses, which will need to be specified for this project, e.g. insertions, deletions, copy-number variations (CNV), inversions, and translocations.
 
 ## Main stakeholders
-•	The Swedish reference population project
+* The Swedish reference population project
 Running SV on 1000 individuals. The SV calls will be used to produce a SV freq table as a part of the SweFreq project.  
-•	The SciLifeLab Human WGS National Projects and other Human WGS projects, and NBIS staff supporting such projects.
-•	NGI (Max Käller) and Clinical Genomics (Valtteri Wirta)
+* The SciLifeLab Human WGS National Projects and other Human WGS projects, and NBIS staff supporting such projects.
+* NGI (Max Käller) and Clinical Genomics (Valtteri Wirta)
 
 ## Organisation
 Owner: Björn Nystedt (WGS ToolBox Coordinator)

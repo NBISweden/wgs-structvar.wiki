@@ -34,9 +34,9 @@ Note that SV is an ill-defined concept, including a number of redundant subclass
 * NGI (Max Käller) and Clinical Genomics (Valtteri Wirta)
 
 ## Organisation
-Owner: Björn Nystedt (WGS ToolBox Coordinator)
-Project leader/Scrum master: Pall Olason
-Coders: Johan Viklund, Samuel Lampa
+* Owner: Björn Nystedt (WGS ToolBox Coordinator)
+* Project leader/Scrum master: Pall Olason
+* Coders: Johan Viklund, Samuel Lampa
 
 
 

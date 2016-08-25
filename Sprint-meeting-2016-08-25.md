@@ -15,4 +15,28 @@ Francesco has tried to run Manta and TIDDIT 986 SweRef genomes, and filter 1 sam
 
 * Sync with the SweRef project: SV frequencies will be delivered to the SweRef project, but release and access is controlled by them. 
 
-*  Consider publication of the StructVar WF? Could simplify use if properly citable. 
+*  Consider publication of the StructVar WF? Could simplify use if properly citable. (Possibly as part of SweRef?)
+
+* We will make a brief online sprint meeting in 2 weeks to reach some smaller goals, and aim for second larger one (2 h) in 5 weeks. Åsa Johansson (also NP) suggested to be invited to the next meetings. 
+
+### Sprint meeting Friday 2016-09-09 at 9.30-10.15
+Goals 
+* Implement basic annotation (with SNPeff, vep)
+* Implement TIDDIT as an additional caller (and potentially also CNVnator)
+
+
+### Sprint meeting Friday 2016-09-30 at 9.30-11.30
+Prel. goals
+* Test-result presentation: Test current WF on Irma in NGI production environment. (Francesco, sync directly with Johan)
+
+* Benchmarking: Add GenomeSTRIP calls to Palls benchmarking stats. Find out what can be done with the GenomeSTRIP genotyping module. (Pall, sync with Anna/Jin) 
+
+* Decision: What caller(s) to run in SweRef SV 1.0. Clear alternatives for how to do genotyping. 
+
+
+
+
+
+
+
+ 

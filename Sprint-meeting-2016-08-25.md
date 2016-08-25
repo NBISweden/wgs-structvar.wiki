@@ -3,7 +3,7 @@ Present: Sverker, Anna K, Pall, Johan, Francesco, Sverker, Niklas, Samuel, Jespe
 
 ### 9.30 - 10.15 Presentation of background, benchmarks and decisions, and workflow status (Pall)
 
-* Benchmarks suffer from very limited high qual dataset. Some good data is available from Genome-in-bottle (GIB). Manta generally performs well and is becoming regarded as the "standard" SV caller. Intersect Manta/Fermi gives high precision in Palls benchmarks (if that is desired). 
+* Benchmarks suffer from very limited high-qual datasets. Some good data is available from Genome-in-bottle (GIB). Manta generally performs well and is becoming regarded as the "standard" SV caller. Intersect Manta/Fermi gives high precision in Palls benchmarks (if that is desired). 
 
 * The current workflow is implemented in NextFlow (synergy with RNAseq and Somatic Variant Calling). It includes options to run Manta and/or Fermi. It is working and has been tested with a full WGS genome on Milou. 
 
@@ -15,7 +15,7 @@ Francesco has tried to run Manta and TIDDIT 986 SweRef genomes, and filter 1 sam
 
 * Sync with the SweRef project: SV frequencies will be delivered to the SweRef project, but release and access is controlled by them. 
 
-*  Consider publication of the StructVar WF? Could simplify use if properly citable. (Possibly as part of SweRef?)
+* Consider publication of the StructVar WF? Could simplify use if properly citable. (Possibly as part of SweRef?)
 
 * We will make a brief online sprint meeting in 2 weeks to reach some smaller goals, and aim for second larger one (2 h) in 5 weeks. Åsa Johansson (also NP) suggested to be invited to the next meetings. 
 

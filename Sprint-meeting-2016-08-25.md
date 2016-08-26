@@ -1,5 +1,5 @@
 ### Late kick-off, 2016 08 25
-Present: Sverker, Anna K, Pall, Johan, Francesco, Sverker, Niklas, Samuel, Jesper
+Present: Sverker, Anna K, Pall, Johan, Francesco, Sverker, Niclas, Samuel, Jesper
 
 ### 9.30 - 10.15 Presentation of background, benchmarks and decisions, and workflow status (Pall)
 

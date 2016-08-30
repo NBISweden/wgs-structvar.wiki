@@ -1,0 +1,1 @@
+[Palls slides](https://github.com/NBISweden/wgs-structvar/blob/master/docs/SV_calling.pdf)

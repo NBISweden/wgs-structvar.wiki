@@ -19,7 +19,7 @@ Francesco has tried to run Manta and TIDDIT 986 SweRef genomes, and filter 1 sam
 
 * We will make a brief online sprint meeting in 2 weeks to reach some smaller goals, and aim for second larger one (2 h) in 5 weeks. Åsa Johansson (also NP) suggested to be invited to the next meetings. 
 
-### Sprint meeting Friday 2016-09-09 at 9.30-10.15 (video conf)
+### Sprint meeting Friday 2016-09-09 at 9.15-10.00 (video conf)
 Goals 
 * Implement basic annotation (with SNPeff, vep)
 * Implement TIDDIT as an additional caller (and potentially also CNVnator)

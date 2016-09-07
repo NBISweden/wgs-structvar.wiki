@@ -1,4 +1,4 @@
-# Sprint meeting Friday 2016-09-09 at 9.15-10.00 (video conf)
+## Sprint meeting Friday 2016-09-09 at 9.15-10.00 (video conf)
 
 
 ### Status of the goals for this sprint

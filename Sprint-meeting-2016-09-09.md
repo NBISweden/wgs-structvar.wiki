@@ -1,5 +1,13 @@
 ## Sprint meeting Friday 2016-09-09 at 9.15-10.00 (video conf)
 
+Physical meeting room: Uppsala BMC, E10:3314
+
+Virtual meeting room: SciLifeLab@vconf.kth.se ; Pinkod: 8800; Rumsnummer: 9909 
+* SIP/H323: connect to SciLifeLab@vconf.kth.se. 
+* Web browser: https://vconf.kth.se/. Set SciLifeLab as conference room and ad your name below 
+* Other connection options: 
+https://intra.kth.se/it/kth-videconferencing/videoconferencing/video-conf/new-virtual-meeting-rooms-solution-1.568176 
+
 
 ### Status of the goals for this sprint
 

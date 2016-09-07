@@ -1,7 +1,7 @@
 ### Late kick-off, 2016 08 25
 Present: Sverker, Anna K, Pall, Johan, Francesco, Sverker, Niclas, Samuel, Jesper
 
-### 9.15 - 10.00 Presentation of background, benchmarks and decisions, and workflow status (Pall)
+### 9.30 - 10.15 Presentation of background, benchmarks and decisions, and workflow status (Pall)
 
 * Benchmarks suffer from very limited high-qual datasets. Some good data is available from Genome-in-bottle (GIB). Manta generally performs well and is becoming regarded as the "standard" SV caller. Intersect Manta/Fermi gives high precision in Palls benchmarks (if that is desired). 
 

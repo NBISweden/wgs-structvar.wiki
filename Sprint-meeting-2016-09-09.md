@@ -8,17 +8,18 @@ Virtual meeting room: SciLifeLab@vconf.kth.se ; Pinkod: 8800; Rumsnummer: 9909
 
 ### Status of the goals for this sprint
 
-1. Implement basic annotation (with SNPeff, vep)
+**Implement basic annotation (with SNPeff, vep)**
 
-**Status:** Almost there. 
-
-
-2. Implement TIDDIT and CNVnator as an additional (optional) callers
-
-**Status:** Almost there. 
+Status: Almost there. 
 
 
-3. Notes and discussion
+**Implement TIDDIT and CNVnator as an additional (optional) callers**
+
+Status: Almost there. 
+
+
+** Notes and discussion**
+
 Pall has not yet had time to install GenomeSTRIP; still kept as a goal for next sprint as planned. 
 
 We had a discussion about how various callers perform, in particular for large events. Daniel/Jesper/Francesco/ runs a combo of TIDDIT + CNVnator, and then genotypes based on a database solution. In this project, we will first focus on the primary workflow. Manta appear to be state-of-the art right now. Noone could provide any relevant benchmark between TIDDIT and Manta at this meeting, so Manta remains the default for now. 

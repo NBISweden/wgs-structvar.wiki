@@ -18,6 +18,13 @@ Implement TIDDIT and CNVnator as an additional (optional) callers
 **Status:** Almost there. 
 
 
+Pall has not yet had time to install GenomeSTRIP; still kept as a goal for next sprint as planned. 
+
+We had a discussion about how various callers perform, in particular for large events. Daniel/Jesper/Francesco/ runs a combo of TIDDIT + CNVnator, and then genotypes based on a database solution. In this project, we will first focus on the primary workflow. Manta appear to be state-of-the art right now. Noone could provide any relevant benchmark between TIDDIT and Manta at this meeting, so Manta remains the default for now. 
+
+Comparing cohorts eg to the SweRef pop is outside the scope of this project, but it is of course 
+
+
 ### Revision of the goals for the next sprint (Next meeting planned for Friday 2016-09-30 at 9.30-11.30, on-site, Uppsala)
 
 Goals

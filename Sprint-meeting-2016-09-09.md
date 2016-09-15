@@ -22,7 +22,7 @@ Pall has not yet had time to install GenomeSTRIP; still kept as a goal for next 
 
 We had a discussion about how various callers perform, in particular for large events. Daniel/Jesper/Francesco/ runs a combo of TIDDIT + CNVnator, and then genotypes based on a database solution. In this project, we will first focus on the primary workflow. Manta appear to be state-of-the art right now. Noone could provide any relevant benchmark between TIDDIT and Manta at this meeting, so Manta remains the default for now. 
 
-Comparing cohorts eg to the SweRef pop is outside the scope of this project, but it is of course 
+An important note is that within the scope of this project is only to enable filtering between your own cohort and a freq table from the SweRef pop. Utilizing individual SV genotypes from SweRef is out-of-scope for now, and hence the database solution has to be continued to be explored in other projects (eg Nordenskjöld/Lindstrand, SweRef). We will revisit this discussion at the next sprint meeting. 
 
 
 ### Revision of the goals for the next sprint (Next meeting planned for Friday 2016-09-30 at 9.30-11.30, on-site, Uppsala)

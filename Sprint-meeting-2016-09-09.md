@@ -18,7 +18,7 @@ Status: Almost there.
 
 Goals
 
-* Finnish basic annotation. Annotation will be done at the vcf from each caller separately, and then join an additional round on the intersected vcf between Manta/Fermi (if that is done).
+* Finish basic annotation. Annotation will be done at the vcf from each caller separately, and then join an additional round on the intersected vcf between Manta/Fermi (if that is done).
 
 * Finish implementation of TIDDIT + CNVnator. 
 

@@ -18,7 +18,7 @@ Status: Almost there.
 Status: Almost there. 
 
 
-** Notes and discussion**
+**Notes and discussion**
 
 Pall has not yet had time to install GenomeSTRIP; still kept as a goal for next sprint as planned. 
 

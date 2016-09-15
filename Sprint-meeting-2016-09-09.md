@@ -20,6 +20,8 @@ Status: Almost there.
 
 **Notes and discussion**
 
+Suggested to use vcf rather than bed format as output also for intersect calls (Manta/Fermi).
+
 Pall has not yet had time to install GenomeSTRIP; still kept as a goal for next sprint as planned. 
 
 We had a discussion about how various callers perform, in particular for large events. Daniel/Jesper/Francesco/ runs a combo of TIDDIT + CNVnator, and then genotypes based on a database solution. In this project, we will first focus on the primary workflow. Manta appear to be state-of-the art right now. Noone could provide any relevant benchmark between TIDDIT and Manta at this meeting, so Manta remains the default for now. 
@@ -31,7 +33,7 @@ An important note is that within the scope of this project is only to enable fil
 
 Goals
 
-* Finish basic annotation. Annotation will be done at the vcf from each caller separately, and then join an additional round on the intersected vcf between Manta/Fermi (if that is done).
+* Finish basic annotation. Annotation will be done at the vcf from each caller separately, and then also run an additional round on the intersected vcf between Manta/Fermi (if that is done).
 
 * Finish implementation of TIDDIT + CNVnator. 
 

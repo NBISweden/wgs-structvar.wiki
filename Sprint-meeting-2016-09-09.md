@@ -9,9 +9,12 @@ Virtual meeting room: SciLifeLab@vconf.kth.se ; Pinkod: 8800; Rumsnummer: 9909
 ### Status of the goals for this sprint
 
 Implement basic annotation (with SNPeff, vep)
+
 **Status:** Almost there. 
 
+
 Implement TIDDIT and CNVnator as an additional (optional) callers
+
 **Status:** Almost there. 
 
 

@@ -36,11 +36,11 @@ Decision: Manta to run for SweRef SV 1.0.
 
 
 
-SweRef resource and StructVar WF
+###SweRef resource and StructVar WF
 
 Propose to 
-a) create "event histograms" from INS, DUP, DEL from SweRef
-b) implement a new WF feature that can filter events based on events histograms in user samples
+* create "event histograms" from INS, DUP, DEL from SweRef
+* implement a new WF feature that can filter events based on events histograms in user samples
 
 
 

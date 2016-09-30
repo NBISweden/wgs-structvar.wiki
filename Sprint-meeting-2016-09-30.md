@@ -4,10 +4,32 @@ Friday Sep 30, 9.30-12.00, on-site at the ground floor (E10:1309) in Navet, BMC 
 
 * Finish basic annotation. Annotation will be done at the vcf from each caller separately, and then also run an additional round on the intersected vcf between Manta/Fermi (if that is done).
 
+Done:
+vep as default. SNPeff works also. 
+
+No bedfiles. Trying to use native vcf files only. 
+Interesting complications in vcf interpretations. 
+
+
 * Finish implementation of TIDDIT + CNVnator.
+
+Not fully implemented yet. 
+
 
 * Test-result presentation: Test current WF on Irma in NGI production environment. (Francesco, sync directly with Johan)
 
+Problem to run on Irma due to no Internet connect. New implementation support non-Internet runs. Not yet tested on Irma due to heavy load on Francesco and Irma. 
+
+
 * Benchmarking: Add GenomeSTRIP calls to Palls benchmarking stats. Find out what can be done with the GenomeSTRIP genotyping module. (Pall, sync with Anna/Jin)
 
+- Preprocessing. 
+- Discovery. Deletion caller. 
+- Genotyping.
+
+
 * Decision: What caller(s) to run in SweRef SV 1.0. Clear alternatives for how to do genotyping.
+
+Decision: Manta to run for SweRef SV 1.0. 
+
+

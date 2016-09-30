@@ -36,7 +36,7 @@ Decision: Manta to run for SweRef SV 1.0.
 
 
 
-###SweRef resource and StructVar WF
+#### Discussion: SweRef resource and StructVar WF
 
 Propose to 
 * create "event histograms" from INS, DUP, DEL from SweRef

@@ -25,11 +25,14 @@ Problem to run on Irma due to no Internet connect. New implementation support no
 
 - Preprocessing. 
 - Discovery. Deletion caller. 
-- Genotyping.
+- Genotyping. Deletion. CNV. Probably not other struct var. 
+
+Needs to run as a GATK queue, so messy to interact with SLURM. There should be libs at Milou/NGI to get this to work. 
 
 
 * Decision: What caller(s) to run in SweRef SV 1.0. Clear alternatives for how to do genotyping.
 
 Decision: Manta to run for SweRef SV 1.0. 
+
 
 

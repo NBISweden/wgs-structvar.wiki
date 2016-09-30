@@ -43,5 +43,23 @@ Propose to
 * implement a new WF feature that can filter events based on events histograms in user samples
 
 
+#### Next sprint mid Oct
+
+Goals
+
+* Implement feature:  Histogram filtering in WF (Pall -> Johan)
+* Implement: To go from histogram bed-tracks to visualize in SweRef Exac browser (Pall to provide Daniel with dummy tracks)
+* Run: WF with Manta on SweRef on Irma (Johan -> Francesco)
+* Benchmarking: Add GenomeSTRIP calls to Palls benchmarking stats. Find out what can be done with the GenomeSTRIP genotyping module. (Pall, sync with Anna/Jin)
+
+
+
+
+
+
+  
+
+
+
 
  

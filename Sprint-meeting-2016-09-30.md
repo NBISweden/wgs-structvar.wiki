@@ -43,7 +43,7 @@ Propose to
 * implement a new WF feature that can filter events based on events histograms in user samples
 
 
-#### Next sprint mid Oct
+#### Next sprint mid Oct Mon 24 Oct 9-11
 
 Goals
 

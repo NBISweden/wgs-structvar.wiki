@@ -2,4 +2,16 @@ Monday 2016-10-24, 9.00-ca 10.30
 
 E10:3309, BMC, Navet, Uppsala or video. 
 
+We will re-visti the goals. Much of this might remain since both Pall and Johan have been heavily involved in the SweGen 1000 genomes release (which had high priority, https://swefreq.nbis.se/#/). 
+
+
+Goals
+
+* Implement feature: Histogram filtering in WF (Pall -> Johan)
+* Implement process: To go from histogram bed-tracks to visualize in SweRef Exac browser (Pall to provide Daniel with dummy tracks)
+* Run: WF with Manta on SweRef on Irma (Johan -> Francesco)
+* Benchmarking: Add GenomeSTRIP calls to Palls benchmarking stats. Find out what can be done with the GenomeSTRIP genotyping module. (Pall, sync with Anna/Jin)
+* Finish implementation of TIDDIT + CNVnator.
+
+
 

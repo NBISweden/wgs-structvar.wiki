@@ -4,11 +4,13 @@ E10:3309, BMC, Navet, Uppsala or video.
 
 Virtual meeting room: SciLifeLab@vconf.kth.se ; Pinkod: 8800; Rumsnummer: 9909
 
-    SIP/H323: connect to SciLifeLab@vconf.kth.se.
-    Web browser: https://vconf.kth.se/. Set SciLifeLab as conference room and ad your name below
+SIP/H323: connect to SciLifeLab@vconf.kth.se.
+
+Web browser: https://vconf.kth.se/. Set SciLifeLab as conference room and ad your name below
 
 
-We will re-visti the goals. Much of this might remain since both Pall and Johan have been heavily involved in the SweGen 1000 genomes release (which had high priority, https://swefreq.nbis.se/#/). 
+
+We will go through the goals below. Much of this might remain since both Pall and Johan have been heavily involved in the SweGen 1000 genomes release (which had high priority, https://swefreq.nbis.se/#/). 
 
 
 Goals

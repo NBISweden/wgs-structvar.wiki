@@ -31,7 +31,7 @@ We will go through the goals below. Much of this might remain since both Pall an
  - Pall got some info from Jin. Installation works on test data. Tried on singe bam files. Might need 20-30 samples per run. 
  Pall to use test sample from another project to see if it can run. (Hours on the ToolBox project)
 
-
+* Pall slutar Dec 9. Björn to sort out staff to take over. 
 
 
 

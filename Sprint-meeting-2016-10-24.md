@@ -13,7 +13,7 @@ Web browser: https://vconf.kth.se/. Set SciLifeLab as conference room and ad you
 We will go through the goals below. Much of this might remain since both Pall and Johan have been heavily involved in the SweGen 1000 genomes release (which had high priority, https://swefreq.nbis.se/#/). 
 
 
-Goals
+**Goals**
 
 * Implement feature: Histogram filtering in WF (Pall -> Johan)
  - First create tracks from SweGen 1000 genomes.  

@@ -25,10 +25,10 @@ Goals
  - Status: still to do. 
 
 * Finish implementation of TIDDIT + CNVnator.
-- Status: Still to do
+ - Status: Still to do
 
 * Benchmarking: Add GenomeSTRIP calls to Palls benchmarking stats. Find out what can be done with the GenomeSTRIP genotyping module. (Pall, sync with Anna/Jin)
-- Pall got some info from Jin. Installation works on test data. Tried on singe bam files. Might need 20-30 samples per run. 
+ - Pall got some info from Jin. Installation works on test data. Tried on singe bam files. Might need 20-30 samples per run. 
  Pall to use test sample from another project to see if it can run. (Hours on the ToolBox project)
 
 

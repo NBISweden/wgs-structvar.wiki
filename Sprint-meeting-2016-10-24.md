@@ -18,14 +18,24 @@ Goals
 * Implement feature: Histogram filtering in WF (Pall -> Johan)
  - First create tracks from SweGen 1000 genomes.  
 
-* Implement process: To go from histogram bed-tracks to visualize in SweRef Exac browser (Pall to provide Daniel with dummy tracks)
-
 * Run: WF with Manta on SweRef on Irma (Johan -> Francesco)
- - Francesco needs to testrun on Irma to give feedback to Johan
+ - Needs to testrun on Irma to give feedback to Johan //Björn+ Johan to talk to NGI (Johan D?)
 
+* Implement process: To go from histogram bed-tracks to visualize in SweRef Exac browser (Pall to provide Daniel with dummy tracks)
+ - Status: still to do. 
+
+* Finish implementation of TIDDIT + CNVnator.
+- Status: Still to do
 
 * Benchmarking: Add GenomeSTRIP calls to Palls benchmarking stats. Find out what can be done with the GenomeSTRIP genotyping module. (Pall, sync with Anna/Jin)
-* Finish implementation of TIDDIT + CNVnator.
+- Pall got some info from Jin. Installation works on test data. Tried on singe bam files. Might need 20-30 samples per run. 
+ Pall to use test sample from another project to see if it can run. (Hours on the ToolBox project)
+
+
+
+
+
+
 
 
 

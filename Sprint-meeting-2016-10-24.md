@@ -35,7 +35,6 @@ We will go through the goals below. Much of this might remain since both Pall an
 
 
 
-
-
+Note: Interesting paper by Genome Netherlands 
 
 

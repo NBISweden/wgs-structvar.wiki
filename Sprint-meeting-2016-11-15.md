@@ -1,6 +1,5 @@
 Sprint meeting 2016 11 15
-
-9.00-10.00
+9.00-10.00, Uppsala BMC Navet, E10:2309 or video
 
 Virtual meeting room: SciLifeLab@vconf.kth.se ; Pinkod: 8800; Rumsnummer: 990
 SIP/H323: connect to SciLifeLab@vconf.kth.se.

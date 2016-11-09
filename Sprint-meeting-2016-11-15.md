@@ -2,13 +2,11 @@ Sprint meeting 2016 11 15
 
 9.00-10.00
 
-Virtual meeting room: SciLifeLab@vconf.kth.se ; Pinkod: 8800; Rumsnummer: 9909
-
+Virtual meeting room: SciLifeLab@vconf.kth.se ; Pinkod: 8800; Rumsnummer: 990
 SIP/H323: connect to SciLifeLab@vconf.kth.se.
-
 Web browser: https://vconf.kth.se/. Set SciLifeLab as conference room and ad your name below
 
-Irma has been down so the WF is not yet run on the SweRef cohort.
+Note: Irma has been down so the WF is not yet run on the SweRef cohort.
 
 **Goals**
 

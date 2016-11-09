@@ -2,3 +2,35 @@ Sprint meeting 2016 11 15
 
 9.00-10.00
 
+Virtual meeting room: SciLifeLab@vconf.kth.se ; Pinkod: 8800; Rumsnummer: 9909
+
+SIP/H323: connect to SciLifeLab@vconf.kth.se.
+
+Web browser: https://vconf.kth.se/. Set SciLifeLab as conference room and ad your name below
+
+Irma has been down so the WF is not yet run on the SweRef cohort.
+
+**Goals**
+
+* Implement feature: Histogram filtering in WF (Pall -> Johan)
+ - Create dummy tracks to test filtering. 
+
+* Run: WF with Manta on SweRef on Irma (Johan -> Francesco)
+ - Testruns done (?)
+
+* Implement process: To go from histogram bed-tracks to visualize in SweRef Exac browser (Pall to provide Daniel with dummy tracks)
+ - Create dummy tracks for visualization (same as above) 
+ - Visualize in SweRef ExAC browser
+
+* Finish implementation of TIDDIT + CNVnator.
+ - Status: ?
+
+* Benchmarking: Add GenomeSTRIP calls to Palls benchmarking stats. Find out what can be done with the GenomeSTRIP genotyping module. (Pall, sync with Anna/Jin)
+ - Testrun GenomeSTRIP on Irma with 20-30 samples (1 sample failed). 
+
+* Pall will quit at the bioinfo platform and move back to Island, last day Dec 9. Björn to sort out staff to take over in November. 
+ - Not decided yet. 
+
+
+
+

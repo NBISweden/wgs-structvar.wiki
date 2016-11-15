@@ -11,13 +11,20 @@ Note: Irma has been down so the WF is not yet run on the SweRef cohort.
 
 * Implement feature: Histogram filtering in WF (Pall -> Johan)
  - Create dummy tracks to test filtering. 
-
+ Done!
+ 
 * Run: WF with Manta on SweRef on Irma (Johan -> Francesco)
- - Testruns done (?)
+ - Testruns done, but crashed. Unclear if it was a problem with WF or a problem with the cluster. Cluster has then been down so no more test are done. 
 
+* Feature: Multiple bam-files in paralell. 
+ Done! (Avoids multiple NextFlow sessions)
+
+ 
 * Implement process: To go from histogram bed-tracks to visualize in SweRef Exac browser (Pall to provide Daniel with dummy tracks)
- - Create dummy tracks for visualization (same as above) 
+ - Create dummy tracks for visualization (same as above).  
  - Visualize in SweRef ExAC browser
+
+- 
 
 * Finish implementation of TIDDIT + CNVnator.
  - Status: ?

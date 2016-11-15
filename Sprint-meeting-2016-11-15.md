@@ -21,16 +21,22 @@ Note: Irma has been down so the WF is not yet run on the SweRef cohort.
 
  
 * Implement process: To go from histogram bed-tracks to visualize in SweRef Exac browser (Pall to provide Daniel with dummy tracks)
- - Create dummy tracks for visualization (same as above).  
- - Visualize in SweRef ExAC browser
+ - Create dummy tracks for visualization (same as above).  Done. 
+ - Visualize in SweRef ExAC browser. Björn talk to Daniel. 
 
-- 
+- Add: Create histogram coverage track also. (Pall -> Daniel)
+
 
 * Finish implementation of TIDDIT + CNVnator.
- - Status: ?
+ - Status: Not done. 
+
 
 * Benchmarking: Add GenomeSTRIP calls to Palls benchmarking stats. Find out what can be done with the GenomeSTRIP genotyping module. (Pall, sync with Anna/Jin)
  - Testrun GenomeSTRIP on Irma with 20-30 samples (1 sample failed). 
+
+ Tried successfully: First step worked. Installed so that GenomeSTRIP can work with SLURM. So this is great! 
+ Pall to testrun the other steps too. 
+
 
 * Pall will quit at the bioinfo platform and move back to Island, last day Dec 9. Björn to sort out staff to take over in November. 
  - Not decided yet. 

@@ -3,7 +3,7 @@ XX.00-XX.00, Uppsala BMC Navet, E10:XXXX or video
 
 Virtual meeting room: SciLifeLab@vconf.kth.se ; Pinkod: 8800; Rumsnummer: 990 SIP/H323: connect to SciLifeLab@vconf.kth.se. Web browser: https://vconf.kth.se/. Set SciLifeLab as conference room and ad your name below
 
-Status update
+#Status update
 
 The SV project has been running on low steam for a while for various reasons: limited staff, cluster downtime, focus on getting the SweFreq website in shape and prepareing the SweRef manuscript submission. Intentions have also shifted a bit, with Manta being more accepted as the default tool. We are now close to release of a first simple WF, coded in NextFlow, installed on Bianca. In its most easy form it is just a convenient way to run Manta, with the possibility to include a first rough filtering step based on INS/DEL/DUP/INV frequencies from the SweRef cohort (or other sources). 
 

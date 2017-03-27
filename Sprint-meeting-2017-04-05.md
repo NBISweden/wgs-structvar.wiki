@@ -14,7 +14,8 @@ SV cohort callers like GenomeSTRIP do not really fit in this framework (as it is
 **Goals**
 
 First release version of the WGS-structvar WF. 
-Features to add in current sprint
+
+Final(?) features to add in current sprint
 1. Add post-filter step för reciprocal overlap with bed-files (eg from SweRef freqs)
 2. Avoid stall  if 1 sample fails; run all which works and report all fails at the end. 
 

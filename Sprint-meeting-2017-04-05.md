@@ -1,5 +1,5 @@
-Sprint meeting 2017 03 XX
-XX.00-XX.00, Uppsala BMC Navet, E10:XXXX or video
+Sprint meeting 2017 04 05
+9.00-10.30, Uppsala BMC Navet, E10:3309 or video
 
 Virtual meeting room: SciLifeLab@vconf.kth.se ; Pinkod: 8800; Rumsnummer: 990 SIP/H323: connect to SciLifeLab@vconf.kth.se. Web browser: https://vconf.kth.se/. Set SciLifeLab as conference room and ad your name below
 
@@ -14,6 +14,9 @@ SV cohort callers like GenomeSTRIP do not really fit in this framework (as it is
 **Goals**
 
     First release version of the WGS-structvar WF. 
+    Features to add in current sprint
+      1. Add post-filter step för reciprocal overlap with bed-files (eg from SweRef freqs)
+      2. Avoid stall  if 1 sample fails; run all which works and report all fails at the end. 
 
 **Future**
 

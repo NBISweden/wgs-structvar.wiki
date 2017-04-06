@@ -34,3 +34,5 @@ Final(?) features to add in current sprint
 1. Test post-filter step för reciprocal overlap with bed-files from SweRef freqs.
 2. Finalize sample fail handling; run all which works (and report all fails at the end if possible).  
 3. Get an idea on if FindSV runs smoothly on Bianca.
+
+**Next meeting**

@@ -19,10 +19,18 @@ Final(?) features to add in current sprint
 1. Add post-filter step för reciprocal overlap with bed-files (eg from SweRef freqs)
 2. Avoid stall  if 1 sample fails; run all which works and report all fails at the end. 
 
+
+
 **Future**
 
 * Adding more callers? (TIDDIT? CNVnator?)
 * Close project and move to maintenance?
 
-  **Decision:** Finish Phase 1 of the project, including release of the tool as is now (Manta + Fermi) and include in the SweRef article. 
+  **Decision:** Finish Phase 1 of the project, including release of the tool as is now (Manta + Fermi) and include in the SweRef article. In parallel, Daniel Nilsson et al will try to move FindSV into Bianca. Depending on success, we will either * use FindSV as the recommended user tool 
+* implement the FindSV strategy into the wgs-structvar code (if this is better implemented for Bianca users), and continue FindSV potential further development in the wgs-structvar branch.
 
+**Goals for coming sprint**
+
+1. Test post-filter step för reciprocal overlap with bed-files from SweRef freqs.
+2. Finalize sample fail handling; run all which works (and report all fails at the end if possible).  
+3. Get an idea on if FindSV runs smoothly on Bianca.

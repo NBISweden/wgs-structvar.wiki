@@ -24,4 +24,5 @@ Final(?) features to add in current sprint
 * Adding more callers? (TIDDIT? CNVnator?)
 * Close project and move to maintenance?
 
+  **Decision:** Finish Phase 1 of the project, including release of the tool as is now (Manta + Fermi) and include in the SweRef article. 
 
